@@ -1,13 +1,13 @@
 public class Contador {
 
-    int valor = 0;
+    int valor1 = 0;
 
     public int sumar(int numero) {
-        valor = valor + numero;
-        return valor;
+        valor1 = valor1 + numero;
+        return valor1;
     }
 
     public void reiniciar() {
-        valor = 0;
+        valor1 = 0;
     }
 }
